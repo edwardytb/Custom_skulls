@@ -51,12 +51,6 @@ Si además de las cabezas los menús de cofre salen cortados o desordenados en m
 
 ---
 
-## 🌐 Publicar tu propia copia
-
-Sube los archivos a un repositorio de GitHub, entra en **Settings → Pages** y selecciona la rama `main` y la carpeta `/ (root)`.
-
----
-
 ## 📄 Compatibilidad y licencia
 
 * **Probado en:** Geyser `2.12.1` en Velocity y kits de PlayerKits2.
