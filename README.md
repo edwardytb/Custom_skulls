@@ -8,7 +8,7 @@ Funciona en tu navegador, no se sube ningún archivo a internet.
 
 ## Cómo usarla
 
-1. Abre la página: https://edwardytb.github.io/custom_skulls/ (o abre `index.html` con doble clic).
+1. Abre la página: https://edwardytb.github.io/Custom_skulls/
 2. Si ya tienes un `custom_skulls.json`, cárgalo. Si no, sáltate este paso.
 3. Arrastra los `.yml` donde usas cabezas o elige la carpeta completa. Los kits de PlayerKits2 están en `plugins/PlayerKits2/kits/`.
 4. Si tienes cabezas sueltas, pégalas en el cuadro, una por línea. Acepta texturas (el texto largo que empieza con `eyJ0ZXh0dXJlcy`), enlaces de `textures.minecraft.net`, UUID o nombres de jugador.
