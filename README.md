@@ -51,12 +51,6 @@ If your chest menus look cut off or misaligned on Bedrock phones, check out [Gey
 
 ---
 
-## 🌐 Hosting Your Own Copy
-
-Upload the project files to a GitHub repository, go to **Settings → Pages**, and set the source to the `main` branch and `/ (root)` folder.
-
----
-
 ## 📄 Compatibility & License
 
 * **Tested with:** Geyser `2.12.1` on Velocity and PlayerKits2 kits.
